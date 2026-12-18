@@ -5,7 +5,7 @@
   },
   "LuaSnip": {
     "branch": "master",
-    "commit": "0abc8f390b278c3b4aabc4c004ac8a088b65cf24"
+    "commit": "8f449f085441b134cc7c14f7b4cb55b881f6871a"
   },
   "advanced-git-search.nvim": {
     "branch": "main",
@@ -13,7 +13,7 @@
   },
   "alpha-nvim": {
     "branch": "main",
-    "commit": "4ba26e41990c11620c96c0e1cff20eab65efde4a"
+    "commit": "764cb9e230ac64c22074085a89dfc2b59ef42ea0"
   },
   "autoclose.nvim": {
     "branch": "main",
@@ -29,7 +29,7 @@
   },
   "blink-ripgrep.nvim": {
     "branch": "main",
-    "commit": "f32f34539f148ff298fb5a14a8727ee2bec38e6c"
+    "commit": "c03060e51130df6ec0dfd877fea47cdafe16c882"
   },
   "blink.cmp": {
     "branch": "main",
@@ -45,7 +45,7 @@
   },
   "catppuccin": {
     "branch": "refactor/syntax-highlighting",
-    "commit": "6056f37ecc13403fa42b4f550bd9b1c900a1c433"
+    "commit": "13cd3ddb937d7f843b910b4910fdcf9a7f8a0175"
   },
   "cheatsheet.nvim": {
     "branch": "master",
@@ -69,7 +69,7 @@
   },
   "codecompanion.nvim": {
     "branch": "main",
-    "commit": "36587a09d7afa65ca9970475b037e6c747afe7a0"
+    "commit": "ce09e2f68ab377a40227d1b46876156696dffdc1"
   },
   "colorful-menu.nvim": {
     "branch": "master",
@@ -77,7 +77,7 @@
   },
   "copilot.lua": {
     "branch": "master",
-    "commit": "1d674b416df08e5c54e442503b7703a0df462acf"
+    "commit": "aef4a6a7a97df9bfc66bb3f2593d87aabdb3c79c"
   },
   "crates.nvim": {
     "branch": "main",
@@ -85,7 +85,7 @@
   },
   "csv.vim": {
     "branch": "master",
-    "commit": "375c1a81a4f186ce8949824f3b87ddc6727a63af"
+    "commit": "2c5e9352f1130b28309800dc3bcf3cbd55c22d54"
   },
   "denops.vim": {
     "branch": "main",
@@ -97,7 +97,7 @@
   },
   "dropbar.nvim": {
     "branch": "master",
-    "commit": "f7c6fa21e2a7c32576e7a1791774a3736987f467"
+    "commit": "3b82a6fe9a3b600c7f897df90a562ff44f58f4f5"
   },
   "edgy.nvim": {
     "branch": "main",
@@ -117,7 +117,7 @@
   },
   "fzf": {
     "branch": "master",
-    "commit": "c7bf2b8eea25952dd257a466c0afa72faae206fb"
+    "commit": "96b2a98076a60bfd837fff21ffa57ca4c671c3ef"
   },
   "fzf-lua": {
     "branch": "main",
@@ -125,11 +125,11 @@
   },
   "gitsigns.nvim": {
     "branch": "main",
-    "commit": "ef707fb93301a9b856f36eae4c8f56f5b988a794"
+    "commit": "af9d944f1975414b5642cc189fb80af65f04d547"
   },
   "go.nvim": {
     "branch": "master",
-    "commit": "5622d97078b30d853a0dfaf8cba204263a60c99a"
+    "commit": "850dca8456b6ed3d4e1b87a6fcb0e838ebddedf7"
   },
   "grug-far.nvim": {
     "branch": "main",
@@ -153,7 +153,7 @@
   },
   "indent-blankline.nvim": {
     "branch": "master",
-    "commit": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d"
+    "commit": "241f445e6b6e71880a5c535d450e36d9e85c9f61"
   },
   "jupynium.nvim": {
     "branch": "master",
@@ -181,7 +181,7 @@
   },
   "lspsaga.nvim": {
     "branch": "main",
-    "commit": "cf6fc9473bba1d332eda9887855ea29ed9b37701"
+    "commit": "509a0f9ff1f9f976cdab2744393af4a265dca7d5"
   },
   "lualine.nvim": {
     "branch": "master",
@@ -201,7 +201,7 @@
   },
   "mason-lspconfig.nvim": {
     "branch": "main",
-    "commit": "97ccf96bb2e7adb5f82975068bd4c7307d2afa8a"
+    "commit": "761d376b5fbe6b21f659432ffadc1205c660176c"
   },
   "mason-null-ls.nvim": {
     "branch": "main",
@@ -225,11 +225,11 @@
   },
   "mini.align": {
     "branch": "main",
-    "commit": "a7f24f57e68a72fd6c19e442288ab835a9c40cdd"
+    "commit": "b66a8300762ba0ec34236c995f6d45031f9d089c"
   },
   "mini.cursorword": {
     "branch": "main",
-    "commit": "1600b99d6adab31e7ab3c231111100dbbcefad58"
+    "commit": "fee9913b2a3c236704e1b53b54b0392e5769f20c"
   },
   "minuet-ai.nvim": {
     "branch": "main",
@@ -241,7 +241,7 @@
   },
   "neoconf.nvim": {
     "branch": "main",
-    "commit": "49a66b264658f07d4406bbb53a7ee4faa6481b76"
+    "commit": "662140696eae75116683da40103a387178b3a7dc"
   },
   "neogen": {
     "branch": "main",
@@ -253,7 +253,7 @@
   },
   "none-ls.nvim": {
     "branch": "main",
-    "commit": "0b281893e36fe147077b49f022bf9cd78af3ad12"
+    "commit": "838f6f9df491bf0d3e5afc91866a052ed5d6e680"
   },
   "nui.nvim": {
     "branch": "main",
@@ -265,7 +265,7 @@
   },
   "nvim-bqf": {
     "branch": "main",
-    "commit": "c282a62bec6c0621a1ef5132aa3f4c9fc4dcc2c7"
+    "commit": "fe83fafb9ed0d2144285aa2586a2674ec340aef9"
   },
   "nvim-bufdel": {
     "branch": "main",
@@ -273,7 +273,7 @@
   },
   "nvim-dap": {
     "branch": "master",
-    "commit": "cfa2d58f4537aca6ca83e2de1a0d9f1491121264"
+    "commit": "844fb68fb8716fb85e68e133668f4f195ac7aa5f"
   },
   "nvim-dap-ui": {
     "branch": "master",
@@ -289,7 +289,7 @@
   },
   "nvim-lspconfig": {
     "branch": "master",
-    "commit": "443d92c6bea761ab54cdde46fb197a2b4d614bdd"
+    "commit": "4a70d93bc331b7f6625072a3a688b3c2fffe0189"
   },
   "nvim-nio": {
     "branch": "master",
@@ -313,7 +313,7 @@
   },
   "nvim-tree.lua": {
     "branch": "master",
-    "commit": "5cc8d425c2bf3c09041a2db3cfff6197e2dce34d"
+    "commit": "017a2e40d926b3a7f6683400696d53a0fdd23a54"
   },
   "nvim-treehopper": {
     "branch": "master",
@@ -321,11 +321,11 @@
   },
   "nvim-treesitter": {
     "branch": "main",
-    "commit": "19bdfc04f40ed2ccb3340591d125f759b0406875"
+    "commit": "194492ac65136f5ad94e1815624cc8c2c59851c1"
   },
   "nvim-treesitter-context": {
     "branch": "master",
-    "commit": "8decd73460d26ef0a0befb745d022dd1fc2c38b8"
+    "commit": "67f432e59ebddc2a65535b81750cb68e73d11e01"
   },
   "nvim-treesitter-textobjects": {
     "branch": "main",
@@ -333,7 +333,7 @@
   },
   "nvim-ts-autotag": {
     "branch": "main",
-    "commit": "d7220b55e16ed3c04e88086256def5d282429493"
+    "commit": "dbecc3dacf47cfb6a68c444fc2243034986a61ee"
   },
   "nvim-ts-context-commentstring": {
     "branch": "main",
@@ -341,7 +341,7 @@
   },
   "nvim-web-devicons": {
     "branch": "master",
-    "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c"
+    "commit": "d068bface7c68e6bcfb48b55e1f153b9193eebdd"
   },
   "nvim-window-picker": {
     "branch": "main",
@@ -373,7 +373,7 @@
   },
   "project.nvim": {
     "branch": "main",
-    "commit": "a16a140a2284ec59341906ee4ca807a22eb649eb"
+    "commit": "2d0bde937c10baff418f27092cdbff9101cae3ac"
   },
   "rainbow-delimiters.nvim": {
     "branch": "master",
@@ -385,11 +385,11 @@
   },
   "render-markdown.nvim": {
     "branch": "main",
-    "commit": "9c235bedc4f96145e63fcad5b78cd78bce8822c4"
+    "commit": "d0eec75532054052517b493f70d9e804fb40a35c"
   },
   "rustaceanvim": {
     "branch": "main",
-    "commit": "b7ca983c6ec88c94cf25e5deaad96df9a68b9a98"
+    "commit": "df10b902a13c4dc4283370c8b1f894dee52c4c7f"
   },
   "search.nvim": {
     "branch": "main",
@@ -405,7 +405,7 @@
   },
   "smart-splits.nvim": {
     "branch": "master",
-    "commit": "72d073c5a10f6aec93e7cb7f5dc450f9559ed376"
+    "commit": "6bca1b7ce2760d43e1cb0dc1d546184b4b67d373"
   },
   "smartyank.nvim": {
     "branch": "master",
@@ -421,7 +421,7 @@
   },
   "telescope-frecency.nvim": {
     "branch": "master",
-    "commit": "5479d8a269e30479280c59e44f805396127653e6"
+    "commit": "2f60a09c5f56fd5a6feaee5efcbf10548f61afde"
   },
   "telescope-fzf-native.nvim": {
     "branch": "main",
@@ -453,7 +453,7 @@
   },
   "tiny-inline-diagnostic.nvim": {
     "branch": "main",
-    "commit": "46ae9b3c8f3039e96ff4497d190ad0aee091f30d"
+    "commit": "02804864ff560cf99be11ba4e5a0a7ef62f8593b"
   },
   "todo-comments.nvim": {
     "branch": "main",
@@ -469,7 +469,7 @@
   },
   "trouble.nvim": {
     "branch": "main",
-    "commit": "bd67efe408d4816e25e8491cc5ad4088e708a69a"
+    "commit": "2013559c707ee997a205b29fb21cdde058bb9ad7"
   },
   "vim-better-whitespace": {
     "branch": "master",
